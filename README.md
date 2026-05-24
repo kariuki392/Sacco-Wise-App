@@ -1,73 +1,78 @@
-# Welcome to your Lovable project
+# 🏦 Sacco-Wise App
 
-## Project info
+Sacco-Wise is a modern, transparent digital platform designed to bring Savings and Credit Co-operative (SACCO) concepts into the digital age. By translating traditional SACCO workflows—such as member savings, shared capital accumulation, and micro-loans—into a seamless web experience, Sacco-Wise aims to eliminate operational stress, automate bookkeeping, and guarantee absolute financial transparency for all members.
 
-**URL**: https://lovable.dev/projects/15ac80c2-f69c-4a44-8b3d-755a34390853
+---
 
-## How can I edit this code?
+## 🚀 Key Features
 
-There are several ways of editing your application.
+* **💼 Digital Member Portals:** Onboard members seamlessly, manage profile verification, and track individual savings balances in real time.
+* **📈 Transparent Group Ledger:** Digital tracking of pool deposits, dividends distributions, and asset logs to prevent financial irregularities.
+* **💸 Micro-Credit & Loan Pipelines:** Simple loan application submission interfaces, interest calculator widgets, and repayment tracking dashboards.
+* **🛡️ Full-Stack Reliability:** Rigid client-side data type safety combined with structured database schema policies to safely manage cooperative financial assets.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/15ac80c2-f69c-4a44-8b3d-755a34390853) and start prompting.
+## 🛠️ Built With
 
-Changes made via Lovable will be committed automatically to this repo.
+* **Frontend Framework:** [React](https://react.dev) (Single Page Application)
+* **Language Platform:** [TypeScript](https://typescriptlang.org) (95.2% of codebase ensuring compile-time type checking)
+* **Build Engine:** [Vite](https://vitejs.dev) (Rapid local development HMR and optimized asset bundling)
+* **UI Components:** [shadcn/ui](https://shadcn.com) (Accessible, unstyled component primitives built on Radix UI)
+* **Styling Framework:** [Tailwind CSS](https://tailwindcss.com) with PostCSS (Utility-first configuration)
+* **Backend Database & Storage:** [Supabase](https://supabase.com) (PostgreSQL backend with custom `PLpgSQL` functions and triggers)
+* **AI Prototyping Platform:** Built and managed via the [Lovable.dev](https://lovable.dev) generation ecosystem
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 📂 Codebase Directory Layout
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```text
+├── supabase/               # SQL migrations, database schemas, and configuration
+├── public/                 # Static asset delivery directory (Icons, Logos, Images)
+├── src/
+│   ├── components/         # Reusable structural elements powered by shadcn/ui
+│   └── ...                 # View layouts, dashboards, and reactive state stores
+├── .env                    # Environment setup tracking your Supabase API keys
+├── components.json         # Component library structural metadata for shadcn/ui
+├── eslint.config.js        # JavaScript and TypeScript code style linter rules
+├── index.html              # Base client entry document mounting point
+├── tailwind.config.ts      # Global theme extensions, color schemes, and animations
+├── tsconfig.json           # Global compilation configuration settings
+└── vite.config.ts          # Local development environment runtime configuration
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 💻 Getting Started Locally
 
-**Use GitHub Codespaces**
+Follow these steps to spin up the development ecosystem on your personal computer:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### 1. Prerequisites
+Ensure you have Node.js and its package manager installed:
+* [Download Node.js](https://nodejs.org) (Version `18.x` or higher recommended)
 
-## What technologies are used for this project?
+### 2. Clone the Repository
+```bash
+git clone https://github.com
+cd Sacco-Wise-App
+```
 
-This project is built with:
+### 3. Install Project Dependencies
+```bash
+npm install
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### 4. Boot Up the Vite Local Server
+```bash
+npm run dev
+```
+Open your web browser and navigate to the localhost network string displayed in your console terminal (typically `http://localhost:5173`).
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/15ac80c2-f69c-4a44-8b3d-755a34390853) and click on Share -> Publish.
+## ☁️ Continuous AI Sync (Lovable.dev)
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+This project remains connected to Lovable. 
+* Any edits or text-prompt updates executed through your [Lovable Project Dashboard](https://lovable.dev) automatically generate commits directly to this GitHub repository.
+* Pushing manually to this repository automatically refreshes the deployment previews on the Lovable platform.
